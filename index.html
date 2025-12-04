@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diamond's 21st Birthday Bash</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- p5.js -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.4.2/lib/p5.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  p<div class="invite-container">
+
+    <!-- Hero / Animation Section -->
+    <div id="canvas-wrap" class="animation-container" aria-hidden="true"></div>
+
+    <!-- Event Details Section -->
+    <div class="event-details">
+      <header>
+        <h1>Diamond's 21st Birthday Bash</h1>
+        <p class="date-time">August 28th, 2026 • Starts at 8:28 PM</p>
+        <p class="location">3241 Turn Up Ave</p>
+      </header>
+
+      <section class="description">
+        <p>You're invited to celebrate Diamond's 21st Birthday Bash — a night full of energy, music, and unforgettable vibes. Come dressed to impress and be ready for a night of dancing, neon lights, and memories.</p>
+        <p>This will be the party of the year — you don't want to miss it!</p>
+      </section>
+
+      <!-- ✅ Functional RSVP Button -->
+      <button class="rsvp-btn" onclick="rsvpClicked()">RSVP</button>
+    </div>
+
+    <!-- Footer / Host Info -->
+    <footer>
+      <p>Hosted by Diamond</p>
+    </footer>
+  </div>
+
+  <!-- JS Function for RSVP Button -->
+  <script>
+    function rsvpClicked() {
+      alert('Thank you! Your RSVP has been noted.');
+    }
+  </script>
+</body>
+</html>

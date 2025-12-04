@@ -1,0 +1,106 @@
+/* ===== BODY / BACKGROUND ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #001f3f, #005eff, #00aaff);
+  background-size: 300% 300%;
+  animation: gradientShift 10s ease infinite;
+  color: white;
+  text-align: center;
+}
+
+/* Background gradient animation */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== INVITE CONTAINER ===== */
+.invite-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== HERO / CANVAS ===== */
+#canvas-wrap {
+  width: 100%;
+  max-width: 900px;
+  height: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  box-shadow: 0 0 30px #00aaff;
+}
+
+/* ===== HEADER ===== */
+header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #3AA8FF;
+  text-shadow: 0 0 10px #00aaff, 0 0 20px #00aaff, 0 0 40px #00aaff;
+  margin: 0;
+}
+
+.date-time, .location {
+  color: #A0E7FF;
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin: 5px 0;
+  text-shadow: 0 0 5px #00cfff;
+}
+
+/* ===== EVENT DETAILS BOX ===== */
+.event-details {
+  margin-top: 0;
+  width: 80%;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #00aaff;
+  box-shadow: 0 0 20px #00aaff;
+  backdrop-filter: blur(8px);
+  animation: glowPulse 2.5s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from { box-shadow: 0 0 15px #00aaff; }
+  to { box-shadow: 0 0 35px #00cfff; }
+}
+
+.event-details p {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+/* ===== RSVP BUTTON ===== */
+.rsvp-btn {
+  display: block;
+  margin: 25px auto 0 auto;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #3AA8FF, #90ccf4);
+  color: #1d539a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.rsvp-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #3AA8FF;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  margin-top: 15px;
+  color: #A0E7FF;
+}
